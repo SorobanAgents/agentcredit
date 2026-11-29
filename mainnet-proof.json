@@ -1,0 +1,13 @@
+{
+  "protocol": "AgentCredit",
+  "version": "0.1.0",
+  "network": "stellar-mainnet-protocol-30",
+  "txHash": "3a1d2d4b75a5797ae336f73460bfb5d0379404b7c5f1c286671d0ca68df2c167",
+  "ledger": 65730397,
+  "memo": "credit-drw-mx1j5mj0",
+  "agent": "GBHM5SCH2R5W5S63HVMQCXOFGCEXPSE2KL4GYRJY7GRTL4MYDB6M2CKY",
+  "beneficiary": "GBHRSZLBJNR32ERCZT6PE3HJVVQGXT5KWQXGL5SVEPJXUQUDXSDBCWVE",
+  "creditScore": 1000,
+  "approvedLimitXLM": 100,
+  "timestamp": "2026-11-29T07:41:16.497Z"
+}
