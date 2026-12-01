@@ -1,0 +1,16 @@
+{
+  "contractId": "CC4RVW4XLJESQOVWA2J2JPEHFWDD2VKA4AIUFDDY5YRSIFVZLGGDYTYM",
+  "wasmHashHex": "5a2ce4cf4d8d577d93297a574f7d79c50410da69fa5159b567e0c29b7bfda1c8",
+  "wasmSizeKb": "22.54",
+  "uploadTxHash": "3b08cbf8f1ba966071105e36d1624c1b72b52c344de0c76b6d1dded7a770110d",
+  "createTxHash": "c64bc5d3cf865486d02c53351d00ca962f61b8d08f2640f2b6d069ac018c35f9",
+  "network": "Stellar Testnet",
+  "tokenAddress": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "explorerUrl": "https://stellar.expert/explorer/testnet/contract/CC4RVW4XLJESQOVWA2J2JPEHFWDD2VKA4AIUFDDY5YRSIFVZLGGDYTYM",
+  "verifiedTxs": {
+    "initTx": "a41702d102a3c596b35817ba3bfafbad6bb0f7c21a251bee40cc5bc853f3612e",
+    "openCreditLineTx": "731c1f5d98c585440967e696040346af57d32c28b3c74c33200cba2887a6df87",
+    "drawdownTx": "780ce319f04d0bc95a5ee0c27b1dc022e744f3fb75dd00e596cf362668c73dc9",
+    "repayTx": "ef164806d7f3e86953c473d085ae205b66bd7d904f1c07920df919767a2c216c"
+  }
+}
