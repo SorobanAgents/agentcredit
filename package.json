@@ -7,7 +7,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "node test/test-agentcredit.js",
+    "test": "node test/test-agentcredit.js && node test/test-x402-repayment.js",
     "verify:mainnet": "npx tsx scripts/verify-mainnet-agentcredit.ts"
   },
   "keywords": [
